@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+.env.production
+client/dist/
+*.log
+npm-debug.log*
+.DS_Store
+.idea/
+.vscode/
